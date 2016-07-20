@@ -8,7 +8,7 @@ Many Windows users use QImage for this purpose, however, QImage only runs on Win
 
 ## Development
 
-Inkjet Plumber is written in C++ using the [Qt Framework]((https://www.qt.io/) and built for the Mac OSX operating system. While the Qt Framework is very portable, I do not have access to any Windows systems, so I can only provide an executable build for the Mac operating system at this time.
+Inkjet Plumber is written in C++ using the [Qt Framework](https://www.qt.io/) and built for the Mac OSX operating system. While the Qt Framework is very portable, I do not have access to any Windows systems, so I can only provide an executable build for the Mac operating system at this time.
 
 ## Downloads
 

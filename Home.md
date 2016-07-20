@@ -1,6 +1,6 @@
 # Welcome to the Inkjet Plumber Wiki                                                                                    
 ## Overview
-Inkjet Plumber is an application for the Mac that allows you to send a small print job to one or more of your printers at an interval of your choosing. It was written with inkjet printers in mind, for those of us that aren't heavy print users and may have days, weeks, or even months go by without printing to your inkjet printer.
+Inkjet Plumber is an application for the Mac that allows you to send a small print job to one or more of your printers at an interval of your choosing. It was written with inkjet printers in mind, for those of us that aren't heavy print users and may have days, weeks, or even months pass by without printing to your inkjet printer.
 
 I make no claims that Inkjet Plumber will actually prevent clogs or save you ink, however, it's commonly accepted that it's best to exercise your inkjet printer rather than leave idle (or powered off) for long periods of time.
 

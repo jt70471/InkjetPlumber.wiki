@@ -14,7 +14,7 @@ When you click on the red (close) button in the window title, Inkjet Plumber wil
 ## Using Inkjet Plumber
 Once you have installed Inkjet Plumber, click on the menuBar icon and choose the "Preferences..." menu item. This will open a dialog box where you may change the settings that control how Inkjet Plumber functions.
 
-By default, Inkjet Plumber should discover all of the print drivers you have installed and each newly added printer will be disabled by default. You must enable the maintenance job for each printer that you wish Inkjet Plumber to send the small maintenance print jobs.
+By default, Inkjet Plumber should discover all of the print drivers you have installed and each newly added printer will be disabled by default. You must enable the maintenance job for each printer that you wish to use.
 
 ## System Requirements
 Inkjet Plumber is currently only available on the Mac OSX operating system 10.8 and higher.
